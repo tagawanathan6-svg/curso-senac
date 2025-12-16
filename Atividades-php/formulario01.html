@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário01</title>
+    <Style>
+        h1 {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            background-color: orange;
+            padding: 5px 20px;
+            border-radius: 10000px;
+        }
+
+        body {
+            text-align: center;
+            background-color: rgb(71, 216, 38);
+        }
+
+        input {
+            border-radius: 30px;
+            background-color: orange;
+            padding: 10px 35px;
+        }
+
+        button {
+            border-radius: 20px;
+            padding: 5px 10px;
+        }
+    </Style>
+</head>
+
+<body>
+    <h1>Cálculo da média do estudante </h1>
+    <form action="situação-problema-1.php" method="post">
+        
+
+        <label for="txtnome">Nome:</label> <br>
+        <input type="text" id="txtnome" name="txtnome"> <br><br><br><br>
+
+        <label for="numNota1">Nota01:</label> <br>
+        <input type="number" id="numNota1" name="numNota1"> <br><br>
+
+        <label for="numNota2">Nota02:</label> <br>
+        <input type="number" id="numNota2" name="numNota2"><br><br>
+
+        <label for="numNota3">Nota03:</label> <br>
+        <input type="number" id="numNota3" name="numNota3"><br><br>
+
+        <button type="submit">Calcular a media</button>
+
+    </form>
+</body>
+
+</html>

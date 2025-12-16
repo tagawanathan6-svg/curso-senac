@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senha e usuário</title>
+   
+    <style>
+        body{
+            background-color: antiquewhite;
+            color: black;
+            text-align: center;
+        }
+        label{
+            text-transform: uppercase;
+        }
+        button{
+            background-color: rgb(85, 80, 65);
+            color: white;
+            padding: 10px 20px;
+            margin: 20px;
+            text-decoration: none;
+            border-radius: 10px;
+            border: 2px solid rgb(87, 83, 75);
+            text-transform: uppercase;
+            box-shadow: 2px 2px 4px black rgba(0, 0, 0,0,0.4);
+        }
+        input{
+            background-color: rgb(197, 186, 155);
+            color: white;
+            padding: 10px 50px;
+            margin: 20px;
+            text-decoration: none;
+            border-radius: 10px;
+            border: 2px solid rgb(185, 174, 154);
+            text-transform: uppercase;
+            box-shadow: 2px 2px 4px black rgba(0, 0, 0,0,0.4);
+        }
+    </style>
+</head>
+<body>
+    <form action="Atividade4.php" method="post">
+    <h1>Login de usuário</h1>
+    <label for="usuário">Usuário</label><br>
+    <input type="text" id="usuário" name="usuário"><br>
+
+    <label for="senha">Senha</label><br>
+    <input type="password" id="senha" name="senha"><br>
+    <button type="submit">Entrar</button>
+    <button type="reset">Recomeçar</button>
+    </form>
+    
+</body>
+</html>

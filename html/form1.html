@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta nome="keywords" content="tags html, formulário">
+  <meta nome="description" content="Aprendendo as tags HTML para formulário">
+  <meta nome="autor" content="Nathan K">
+  <title>Exemplo de formulário</title>
+  <style>
+  
+
+  </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Formulário de cadastro</h1>
+  <form action="salvar.php" method="post">
+    <!-- Campo de texto-->
+    <label for="nome"><span>*</span>Nome:</label><br>
+    <input type="text" id="nome" name="nome" required><br><br>
+
+    <!-- Campo de email-->
+    <label for="email"><span>*</span>E-email :</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <!-- Campo senha-->
+    <label for="senha"><span>*</span>Senha :</label><br>
+    <input type="password" id="senha" name="senha" required minlength="8" 
+    pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9](?=.*[\W_])).+" title="A senha deve conter: maiúsculas, minúsculas, números e caractere especial"><br><br>
+
+    <!-- Menu suspenso-->
+    <label for="cidade">Cidade</label><br>
+    <select name="cidade" id="cidade">
+      <option value="ctba">Curitiba</option>
+      <option value="ctba">Londrina</option>
+      <option value="ctba">Maringá</option>
+    </select><br><br>
+
+    <!-- Botões de opção ou radio -->
+    <p>Sexo</p>
+    <input type="radio" id="masculino" name="sexo" value="M">Masculino<br>
+    <input type="radio" id="feminino" name="sexo" value="F">Feminino<br><br>
+    <!-- type radio escolhemos apenas uma opção -->
+
+    <!-- Caixas de seleção ou checkbox -->
+    <input type="checkbox" id="tecnologia" name="interesses" value="Tecnologia">
+    <label for="tecnologia">Tecnologia</label><br>
+
+    <input type="checkbox" id="design" name="interesses" value="design">
+    <label for="design">Design</label>
+
+    <input type="checkbox" id="ia" name="interesses" value="ia">
+    <label for="ia">Inteligência artificial</label><br>
+    <!-- area de texto -->
+    <label for="mensagem">mensagem</label><br>
+    <textarea name="mensagem" id="mensagem" cols="40"></textarea><br><br>
+    <!-- botoes -->
+    <button type="submit">Enviar</button>
+    <button type="reset">Limpar campos</button>
+    <button type="button">Usado para algo</button>
+  </form>
+</body>
+
+</html>

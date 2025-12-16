@@ -1,0 +1,91 @@
+body {
+    background-color: white;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    color: #2c3e50;
+}
+
+form {
+    background-color: #d9d0d0;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 20px 90px rgba(0, 0, 0, 0.1);
+}
+
+/* Campos e labels */
+label {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: aqua;
+    outline: none;
+}
+textarea{
+    resize: vertical;
+    min-width: 80px;
+}
+/* Radio e checkbox */
+p{
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+input[type="radio"]
+input[type="checkbox"]{
+    margin-right: 6px;
+    accent-color: #2980b9; /* definir cor de destaque em alguns constrates de formulários */
+}
+/* Botões */
+button{
+    background-color: #2980b9;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+button[type="reset"]{
+background-color: #d9d0d0;
+color: #2c3e50;
+margin-left: 8px;
+}
+button:hover{
+    background-color: #2980b9;
+}button[type="reset"]:hover{
+    background-color: #a0a6a9;
+}
+span{
+    color: red;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+           background-color: antiquewhite;
+            color: black;
+            text-align: center;
+        }
+        button{
+            background-color: rgb(85, 80, 65);
+            color: white;
+            padding: 10px 20px;
+            margin: 20px;
+            text-decoration: none;
+            border-radius: 10px;
+            border: 2px solid rgb(87, 83, 75);
+            text-transform: uppercase;
+            box-shadow: 2px 2px 4px black rgba(0, 0, 0,0,0.4);
+
+        }
+        input{
+            background-color: rgb(197, 186, 155);
+            color: white;
+            padding: 10px 50px;
+            margin: 20px;
+            text-decoration: none;
+            border-radius: 10px;
+            border: 2px solid rgb(185, 174, 154);
+            text-transform: uppercase;
+            box-shadow: 2px 2px 4px black rgba(0, 0, 0,0,0.4);
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <h1>Conversão de dinheiro</h1>
+    <form action="Atividade6.php" method="post">
+    <label for="real">Qual tipo de moeda: </label>
+    <input type="text" id="real" name="real"><br>
+
+    <label for="dinheiro">Quantidade de reais: </label>
+    <input type="number" id="dinheiro" name="dinheiro"><br>
+
+    <button type="submit">Conversão</button>      
+    </form>
+</body>
+</html>
